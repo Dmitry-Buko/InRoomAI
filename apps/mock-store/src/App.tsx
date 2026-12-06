@@ -59,10 +59,12 @@ export const App: React.FC = () => {
           </a>
 
           <div className="store-header-actions">
-            <button type="button" className="btn-outline" onClick={() => setDevModalOpen(true)}>
-              <Code2 size={15} />
-              {isSupabaseCloud ? 'Supabase Cloud' : 'API / Код виджета'}
-            </button>
+            {import.meta.env.DEV && (
+              <button type="button" className="btn-outline" onClick={() => setDevModalOpen(true)}>
+                <Code2 size={15} />
+                {isSupabaseCloud ? 'Supabase Cloud' : 'API / Код виджета'}
+              </button>
+            )}
 
             <button
               type="button"
@@ -219,17 +221,19 @@ export const App: React.FC = () => {
         onOpenAIWidget={() => setWidgetOpen(true)}
       />
 
-      {/* Server & Embed Code Config Modal */}
-      <EmbedCodeModal
-        isOpen={devModalOpen}
-        apiEndpoint={apiEndpoint}
-        supabaseAnonKey={supabaseAnonKey}
-        onSaveConfig={(ep, key) => {
-          setApiEndpoint(ep || DEFAULT_ENDPOINT);
-          setSupabaseAnonKey(key);
-        }}
-        onClose={() => setDevModalOpen(false)}
-      />
+      {/* Server & Embed Code Config Modal (dev only) */}
+      {import.meta.env.DEV && (
+        <EmbedCodeModal
+          isOpen={devModalOpen}
+          apiEndpoint={apiEndpoint}
+          supabaseAnonKey={supabaseAnonKey}
+          onSaveConfig={(ep, key) => {
+            setApiEndpoint(ep || DEFAULT_ENDPOINT);
+            setSupabaseAnonKey(key);
+          }}
+          onClose={() => setDevModalOpen(false)}
+        />
+      )}
 
       {/* Embedded Shadow DOM AI Widget */}
       <InRoomWidget
