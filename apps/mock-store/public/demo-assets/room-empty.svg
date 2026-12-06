@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840">
+  <defs>
+    <linearGradient id="emptyBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f0efec"/>
+      <stop offset="100%" stop-color="#e3e1dc"/>
+    </linearGradient>
+    <linearGradient id="emptyFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#cbc6be"/>
+      <stop offset="100%" stop-color="#b4afa6"/>
+    </linearGradient>
+    <linearGradient id="daylight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d7ecff"/>
+      <stop offset="100%" stop-color="#f5faff"/>
+    </linearGradient>
+  </defs>
+  <!-- Ceiling -->
+  <polygon points="0,0 1200,0 1010,115 190,115" fill="#fbfbfb"/>
+  <!-- Back wall -->
+  <rect x="190" y="115" width="820" height="445" fill="url(#emptyBack)"/>
+  <!-- Left wall -->
+  <polygon points="0,0 190,115 190,560 0,725" fill="#e5e4e0"/>
+  <!-- Right wall with window -->
+  <polygon points="1010,115 1200,0 1200,725 1010,560" fill="#dcdbd7"/>
+  <polygon points="1038,165 1175,95 1175,585 1038,495" fill="url(#daylight)" stroke="#ffffff" stroke-width="10"/>
+  <line x1="1106" y1="130" x2="1106" y2="540" stroke="#ffffff" stroke-width="8"/>
+  <!-- Empty room floor -->
+  <polygon points="190,560 1010,560 1200,725 1200,840 0,840 0,725" fill="url(#emptyFloor)"/>
+  <!-- Subtle daylight reflection on floor -->
+  <polygon points="780,560 1010,560 1160,740 840,740" fill="#ffffff" fill-opacity="0.16"/>
+  <!-- White baseboards -->
+  <rect x="190" y="544" width="820" height="16" fill="#f7f7f5"/>
+  <polygon points="0,705 190,544 190,560 0,725" fill="#eeedea"/>
+  <polygon points="1010,544 1200,705 1200,725 1010,560" fill="#e2e1dd"/>
+</svg>

@@ -1,0 +1,22 @@
+{
+  "name": "inroom-ai-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n API,STORE -c cyan,magenta \"npm.cmd run dev:proxy\" \"npm.cmd run dev:store\"",
+    "dev:proxy": "npm.cmd --workspace @inroom/local-proxy run dev",
+    "dev:store": "npm.cmd --workspace @inroom/mock-store run dev",
+    "build:widget": "npm.cmd --workspace @inroom/widget run build",
+    "build:store": "npm.cmd --workspace @inroom/mock-store run build",
+    "build": "npm.cmd run build:widget && npm.cmd run build:store",
+    "typecheck": "npm.cmd --workspace @inroom/widget run typecheck && npm.cmd --workspace @inroom/local-proxy run typecheck && npm.cmd --workspace @inroom/mock-store run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.2"
+  }
+}

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build & cache
+dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Supabase
+supabase/.temp/
+supabase/.branches/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

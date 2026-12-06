@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="oak1" x1="0" y1="0" x2="1" y2="0.15">
+      <stop offset="0%" stop-color="#dcc19b"/>
+      <stop offset="45%" stop-color="#d2b287"/>
+      <stop offset="100%" stop-color="#c8a577"/>
+    </linearGradient>
+    <linearGradient id="oak2" x1="0" y1="0" x2="1" y2="0.1">
+      <stop offset="0%" stop-color="#d5b68d"/>
+      <stop offset="55%" stop-color="#e1c8a5"/>
+      <stop offset="100%" stop-color="#cea97b"/>
+    </linearGradient>
+    <linearGradient id="oak3" x1="0" y1="0" x2="1" y2="0.12">
+      <stop offset="0%" stop-color="#cbb089"/>
+      <stop offset="50%" stop-color="#d8bc95"/>
+      <stop offset="100%" stop-color="#c39f72"/>
+    </linearGradient>
+    <pattern id="grain" width="200" height="80" patternUnits="userSpaceOnUse">
+      <path d="M0 14 Q50 10 100 15 T200 13" fill="none" stroke="#8c673e" stroke-opacity="0.16" stroke-width="1.6"/>
+      <path d="M0 32 Q60 37 120 30 T200 34" fill="none" stroke="#7a5630" stroke-opacity="0.13" stroke-width="1.2"/>
+      <path d="M0 53 Q45 48 110 55 T200 51" fill="none" stroke="#967047" stroke-opacity="0.15" stroke-width="1.8"/>
+      <path d="M0 71 Q70 75 135 69 T200 72" fill="none" stroke="#7a5630" stroke-opacity="0.12" stroke-width="1.1"/>
+      <ellipse cx="145" cy="40" rx="14" ry="4" fill="#8b653c" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+  <!-- Staggered Oak Laminate Planks -->
+  <g stroke="#8e6c45" stroke-opacity="0.45" stroke-width="2">
+    <rect x="0" y="0" width="520" height="160" fill="url(#oak1)"/>
+    <rect x="520" y="0" width="280" height="160" fill="url(#oak2)"/>
+
+    <rect x="0" y="160" width="260" height="160" fill="url(#oak3)"/>
+    <rect x="260" y="160" width="540" height="160" fill="url(#oak1)"/>
+
+    <rect x="0" y="320" width="610" height="160" fill="url(#oak2)"/>
+    <rect x="610" y="320" width="190" height="160" fill="url(#oak3)"/>
+
+    <rect x="0" y="480" width="380" height="160" fill="url(#oak1)"/>
+    <rect x="380" y="480" width="420" height="160" fill="url(#oak2)"/>
+
+    <rect x="0" y="640" width="540" height="160" fill="url(#oak3)"/>
+    <rect x="540" y="640" width="260" height="160" fill="url(#oak1)"/>
+  </g>
+  <rect width="800" height="800" fill="url(#grain)"/>
+  <!-- Subtle plank bevel highlights -->
+  <g stroke="#fff8ee" stroke-opacity="0.32" stroke-width="1.5">
+    <line x1="0" y1="2" x2="800" y2="2"/>
+    <line x1="0" y1="162" x2="800" y2="162"/>
+    <line x1="0" y1="322" x2="800" y2="322"/>
+    <line x1="0" y1="482" x2="800" y2="482"/>
+    <line x1="0" y1="642" x2="800" y2="642"/>
+  </g>
+</svg>

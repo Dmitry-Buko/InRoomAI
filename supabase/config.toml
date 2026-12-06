@@ -1,0 +1,7 @@
+# Конфигурация Supabase CLI для InRoomAI (совместимо с Supabase Free Tier)
+project_id = "inroom-ai"
+
+[functions.visualize]
+# Отключаем обязательную проверку JWT пользователя, чтобы внешний интернет-магазин
+# мог вызывать виджет для анонимных покупателей с помощью заголовка apikey (Anon Key).
+verify_jwt = false

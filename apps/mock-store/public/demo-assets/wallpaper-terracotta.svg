@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <pattern id="terracottaArches" width="200" height="200" patternUnits="userSpaceOnUse">
+      <rect width="200" height="200" fill="#f3ebe1"/>
+      <path d="M20 200 V95 A80 80 0 0 1 180 95 V200 Z" fill="#dfcab5"/>
+      <path d="M46 200 V106 A54 54 0 0 1 154 106 V200 Z" fill="#c97a5b"/>
+      <path d="M74 200 V118 A26 26 0 0 1 126 118 V200 Z" fill="#efe4d6"/>
+      <line x1="100" y1="15" x2="100" y2="200" stroke="#b16446" stroke-opacity="0.22" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#terracottaArches)"/>
+</svg>

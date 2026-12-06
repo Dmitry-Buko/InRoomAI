@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <defs>
+    <pattern id="sageBotanical" width="200" height="200" patternUnits="userSpaceOnUse">
+      <rect width="200" height="200" fill="#dce4dc"/>
+      <!-- Subtle woven wallpaper texture -->
+      <path d="M0 20 H200 M0 60 H200 M0 100 H200 M0 140 H200 M0 180 H200" stroke="#cdd8cd" stroke-width="0.8" opacity="0.5"/>
+      <!-- Minimalist eucalyptus branch 1 -->
+      <path d="M48 190 Q58 120 44 30" fill="none" stroke="#5f7a66" stroke-width="2.2" stroke-linecap="round"/>
+      <ellipse cx="32" cy="145" rx="16" ry="9" transform="rotate(-32 32 145)" fill="#7d9a84" opacity="0.85"/>
+      <ellipse cx="67" cy="126" rx="17" ry="9" transform="rotate(28 67 126)" fill="#6a8772" opacity="0.82"/>
+      <ellipse cx="34" cy="96" rx="15" ry="8.5" transform="rotate(-26 34 96)" fill="#89a690" opacity="0.85"/>
+      <ellipse cx="64" cy="74" rx="15" ry="8.5" transform="rotate(30 64 74)" fill="#74927b" opacity="0.85"/>
+      <ellipse cx="38" cy="48" rx="12" ry="7" transform="rotate(-24 38 48)" fill="#96b19c" opacity="0.88"/>
+      <!-- Minimalist eucalyptus branch 2 -->
+      <path d="M148 180 Q136 108 156 18" fill="none" stroke="#64806b" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="131" cy="138" rx="15" ry="8.5" transform="rotate(-30 131 138)" fill="#8aa691" opacity="0.82"/>
+      <ellipse cx="166" cy="116" rx="16" ry="8.5" transform="rotate(25 166 116)" fill="#6f8c76" opacity="0.85"/>
+      <ellipse cx="135" cy="82" rx="14" ry="8" transform="rotate(-28 135 82)" fill="#7d9a84" opacity="0.84"/>
+      <ellipse cx="168" cy="56" rx="13" ry="7.5" transform="rotate(28 168 56)" fill="#93ae99" opacity="0.86"/>
+      <circle cx="102" cy="158" r="2.6" fill="#9fb5a3"/>
+      <circle cx="96" cy="54" r="2.2" fill="#9fb5a3"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="800" fill="url(#sageBotanical)"/>
+</svg>
